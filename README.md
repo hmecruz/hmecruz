@@ -2,8 +2,8 @@
 
 ## Henrique Cruz GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=hmecruz&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hmecruz&layout=compact&theme=radical)
+![Stats](https://github-readme-stats.vercel.app/api?username=hmecruz&show_icons=true&theme=radical&PAT_1)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hmecruz&layout=compact&theme=radical&PAT_1)
 
 ---
 
